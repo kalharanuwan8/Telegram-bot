@@ -1,0 +1,22 @@
+{
+  "name": "todobot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@agendajs/mongo-backend": "^3.0.0",
+    "@google/generative-ai": "^0.24.1",
+    "agenda": "^6.2.0",
+    "dayjs": "^1.11.19",
+    "dotenv": "^17.2.3",
+    "mongoose": "^9.1.5",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
